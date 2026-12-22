@@ -1,0 +1,601 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>__BRAND__ — Elegância que transcende o tempo</title>
+    <meta name="description" content="Uma expressão autêntica de estilo, identidade e presença. Noivas, cerimônia e infância em uma coleção autoral. Conheça as peças e fale conosco pelo WhatsApp.">
+    <meta name="theme-color" content="#F4F1EB">
+    <meta name="color-scheme" content="light">
+    <meta name="format-detection" content="telephone=no">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="__BRAND__">
+    <meta property="og:title" content="__BRAND__ — Elegância que transcende o tempo">
+    <meta property="og:description" content="Uma expressão autêntica de estilo, identidade e presença. Conheça a coleção pelo WhatsApp.">
+    <meta property="og:image" content="__OG_IMAGE__">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- __CANONICAL__ -->
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      fetchpriority="high"
+      imagesrcset="/img/noiva-escada-480.avif 480w, /img/noiva-escada-682.avif 682w, /img/noiva-escada-1023.avif 1023w"
+      imagesizes="(min-width: 900px) 42vw, 78vw"
+    >
+
+    <!--
+      Sem JavaScript, ou com "reduzir movimento" ativo, a página é exibida
+      completa e estática. A classe abaixo só existe enquanto a animação de
+      abertura se prepara e é removida sozinha se o script não carregar.
+    -->
+    <script>
+      (function () {
+        var root = document.documentElement;
+        root.classList.add("js");
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+        root.classList.add("anim-pending");
+        setTimeout(function () {
+          root.classList.remove("anim-pending");
+        }, 4000);
+      })();
+    </script>
+
+    <link rel="stylesheet" href="/src/styles/main.css">
+  </head>
+
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <!-- Ícones de interface (Solar / Remix, via Iconify) -->
+    <svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-linecap="square" stroke-width="1.25" d="M6 18L18 6M18 15V6H9" />
+      </symbol>
+      <symbol id="i-up" viewBox="0 0 24 24">
+        <path fill="none" stroke="currentColor" stroke-linecap="square" stroke-width="1.25" d="M12 20L12 4M6 10L12 4L18 10" />
+      </symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24">
+        <path fill="currentColor" d="m7.254 18.494l.724.423A7.95 7.95 0 0 0 12.001 20a8 8 0 1 0-8-8a7.95 7.95 0 0 0 1.084 4.024l.422.724l-.653 2.401zM2.005 22l1.352-4.968A9.95 9.95 0 0 1 2.001 12c0-5.523 4.477-10 10-10s10 4.477 10 10s-4.477 10-10 10a9.95 9.95 0 0 1-5.03-1.355zM8.392 7.308q.202-.014.403-.004q.081.006.162.016c.159.018.334.115.393.249q.447 1.015.868 2.04c.062.152.025.347-.093.537c-.06.097-.154.233-.263.372c-.113.145-.356.411-.356.411s-.099.118-.061.265c.014.056.06.137.102.205l.059.095c.256.427.6.86 1.02 1.268c.12.116.237.235.363.346c.468.413.998.75 1.57 1l.005.002c.085.037.128.057.252.11q.093.039.191.066q.036.01.073.011a.35.35 0 0 0 .295-.142c.723-.876.79-.933.795-.933v.002a.48.48 0 0 1 .378-.127q.092.004.177.04c.531.243 1.4.622 1.4.622l.582.261c.098.047.187.158.19.265c.004.067.01.175-.013.373c-.032.259-.11.57-.188.733a1.2 1.2 0 0 1-.21.302a2.4 2.4 0 0 1-.33.288q-.124.092-.125.09a5 5 0 0 1-.383.22a2 2 0 0 1-.833.23c-.185.01-.37.024-.556.014c-.008 0-.568-.087-.568-.087a9.45 9.45 0 0 1-3.84-2.046c-.226-.199-.436-.413-.65-.626c-.888-.885-1.561-1.84-1.97-2.742a3.5 3.5 0 0 1-.33-1.413a2.73 2.73 0 0 1 .565-1.68c.073-.094.142-.192.261-.305c.126-.12.207-.184.294-.228a1 1 0 0 1 .371-.1" />
+      </symbol>
+    </svg>
+
+    <div class="frame" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- ============================ CABEÇALHO ============================ -->
+    <header class="site-header" data-header>
+      <a class="wordmark" href="#topo" aria-label="__BRAND__ — voltar ao início">__BRAND__</a>
+
+      <nav class="site-nav" aria-label="Navegação principal">
+        <a class="nav-link" href="#manifesto">Manifesto</a>
+        <a class="nav-link" href="#colecao">Coleção</a>
+        <a class="nav-link" href="#convite">Convite</a>
+      </nav>
+
+      <a class="header-cta nav-link" href="__WHATSAPP_URL__" target="_blank" rel="noopener">
+        WhatsApp
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+        <span class="sr-only">(abre em nova aba)</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
+        <span class="menu-toggle__label" data-menu-label>Menu</span>
+        <span class="menu-toggle__bars" aria-hidden="true"><i></i><i></i></span>
+      </button>
+    </header>
+
+    <div class="menu" id="menu" data-menu inert>
+      <nav class="menu__nav" aria-label="Menu">
+        <a class="menu__link" href="#manifesto" data-menu-link><span class="menu__n">01</span><span class="menu__t">Manifesto</span></a>
+        <a class="menu__link" href="#colecao" data-menu-link><span class="menu__n">02</span><span class="menu__t">Coleção</span></a>
+        <a class="menu__link" href="#interludio" data-menu-link><span class="menu__n">03</span><span class="menu__t">Interlúdio</span></a>
+        <a class="menu__link" href="#convite" data-menu-link><span class="menu__n">04</span><span class="menu__t">Convite</span></a>
+      </nav>
+      <div class="menu__foot">
+        <a class="btn btn--light btn--block" href="__WHATSAPP_URL__" target="_blank" rel="noopener">
+          <span class="btn__label">Fale conosco pelo WhatsApp</span>
+          <span class="btn__icon" aria-hidden="true">
+            <svg><use href="#i-arrow" /></svg>
+            <svg><use href="#i-arrow" /></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <main id="conteudo">
+      <!-- ============================== ABERTURA ============================== -->
+      <section class="hero" id="topo" aria-labelledby="hero-title">
+        <div class="hero__head">
+          <p class="hero__eyebrow micro" data-hero-fade>
+            <span>N.º 01</span>
+            <span class="dash" aria-hidden="true"></span>
+            <span>Coleção autoral</span>
+          </p>
+
+          <!-- Quebras deliberadas: a composição em degraus faz a primeira linha
+               tocar a parede branca da fotografia. -->
+          <h1 class="hero__title display" id="hero-title">
+            <span class="tl tl--a"><span class="tl__in">Elegância</span></span>
+            <span class="tl tl--b"><span class="tl__in">que transcende</span></span>
+            <span class="tl tl--c"><span class="tl__in"><em>o tempo.</em></span></span>
+          </h1>
+        </div>
+
+        <figure class="hero__media" data-hero-media>
+          <div class="hero__par" data-hero-par>
+            <picture>
+              <source
+                type="image/avif"
+                srcset="/img/noiva-escada-480.avif 480w, /img/noiva-escada-682.avif 682w, /img/noiva-escada-1023.avif 1023w"
+                sizes="(min-width: 900px) 42vw, 78vw"
+              >
+              <source
+                type="image/webp"
+                srcset="/img/noiva-escada-480.webp 480w, /img/noiva-escada-682.webp 682w, /img/noiva-escada-1023.webp 1023w"
+                sizes="(min-width: 900px) 42vw, 78vw"
+              >
+              <img
+                class="hero__img"
+                src="/img/noiva-escada-682.webp"
+                width="682"
+                height="1024"
+                alt="Noiva de perfil, em vestido de renda bordada com mangas longas, diante de uma escada de madeira."
+                fetchpriority="high"
+                decoding="async"
+                data-hero-img
+              >
+            </picture>
+          </div>
+          <figcaption class="hero__caption micro" data-hero-fade>
+            <span>Fig. 01</span><span>Vestido de noiva em renda bordada</span>
+          </figcaption>
+        </figure>
+
+        <div class="hero__foot">
+          <p class="hero__sub lead" data-hero-fade>Uma expressão autêntica de estilo, identidade e presença.</p>
+          <a class="btn" href="__WHATSAPP_URL__" target="_blank" rel="noopener" data-hero-fade>
+            <span class="btn__label">Conheça a coleção pelo WhatsApp</span>
+            <span class="btn__icon" aria-hidden="true">
+              <svg><use href="#i-arrow" /></svg>
+              <svg><use href="#i-arrow" /></svg>
+            </span>
+            <span class="sr-only">(abre em nova aba)</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- ============================== MANIFESTO ============================== -->
+      <section class="manifesto" id="manifesto" aria-labelledby="manifesto-title" data-zone="light">
+        <div class="sec-head" data-reveal="head">
+          <span class="rule" aria-hidden="true"></span>
+          <p class="micro">Manifesto</p>
+          <p class="micro sec-head__n" aria-hidden="true">(01)</p>
+        </div>
+
+        <div class="manifesto__grid">
+          <h2 class="manifesto__title display" id="manifesto-title" data-lines>
+            <span class="tl tl--a"><span class="tl__in">O estilo passa.</span></span>
+            <span class="tl tl--b"><span class="tl__in">A essência</span></span>
+            <span class="tl tl--c"><span class="tl__in"><em>permanece.</em></span></span>
+          </h2>
+
+          <figure class="plate manifesto__figure" data-reveal="plate" data-parallax>
+            <div class="plate__frame">
+              <div class="plate__par">
+                <picture class="plate__zoom">
+                  <source type="image/avif" srcset="/img/floral-380.avif 380w, /img/floral-584.avif 584w" sizes="(min-width: 900px) 30vw, 74vw">
+                  <source type="image/webp" srcset="/img/floral-380.webp 380w, /img/floral-584.webp 584w" sizes="(min-width: 900px) 30vw, 74vw">
+                  <img class="plate__img" src="/img/floral-584.webp" width="584" height="1024" loading="lazy" decoding="async" alt="Mulher em vestido midi de alças com estampa floral em tons de pêssego e rosa.">
+                </picture>
+              </div>
+            </div>
+            <figcaption class="plate__caption micro"><span>Fig. 02</span><span>Vestido midi em estampa floral</span></figcaption>
+          </figure>
+
+          <div class="manifesto__text">
+            <p class="lead" data-split>Vestir-se é um gesto íntimo. Antes de ser vista, uma roupa precisa ser sentida.</p>
+            <p class="body" data-reveal="fade">
+              Acreditamos na elegância que não depende de estação nem de excesso. Cada peça é pensada para revelar quem a
+              veste — sua identidade, seu ritmo, sua maneira de estar no mundo.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =============================== COLEÇÃO =============================== -->
+      <section class="colecao" id="colecao" aria-labelledby="colecao-title" data-zone="light">
+        <div class="colecao__intro">
+          <div class="sec-head" data-reveal="head">
+            <span class="rule" aria-hidden="true"></span>
+            <p class="micro">A Coleção</p>
+            <p class="micro sec-head__n" aria-hidden="true">(02)</p>
+          </div>
+
+          <div class="colecao__grid">
+            <h2 class="colecao__title display" id="colecao-title" data-lines>
+              <span class="tl tl--a"><span class="tl__in">Três atos,</span></span>
+              <span class="tl tl--b"><span class="tl__in">uma só</span></span>
+              <span class="tl tl--c"><span class="tl__in"><em>assinatura.</em></span></span>
+            </h2>
+
+            <div class="colecao__aside">
+              <p class="body" data-reveal="fade">
+                Do cortejo à noiva, da cerimônia à infância: páginas de um mesmo catálogo, unidas pelo cuidado com o
+                detalhe.
+              </p>
+              <ol class="index" data-reveal="fade">
+                <li><a href="#ato-1"><span class="micro">I</span><span class="index__t">O Cortejo</span></a></li>
+                <li><a href="#ato-2"><span class="micro">II</span><span class="index__t">A Noiva</span></a></li>
+                <li><a href="#ato-3"><span class="micro">III</span><span class="index__t">A Infância</span></a></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <!-- ------------------------------ Ato I ------------------------------ -->
+        <article class="ato ato--1" id="ato-1" aria-labelledby="ato-1-title">
+          <figure class="plate plate--bleed" data-reveal="plate" data-parallax>
+            <div class="plate__frame">
+              <div class="plate__par">
+                <picture class="plate__zoom">
+                  <source type="image/avif" srcset="/img/dama-placa-640.avif 640w, /img/dama-placa-1024.avif 1024w, /img/dama-placa-1536.avif 1536w" sizes="100vw">
+                  <source type="image/webp" srcset="/img/dama-placa-640.webp 640w, /img/dama-placa-1024.webp 1024w, /img/dama-placa-1536.webp 1536w" sizes="100vw">
+                  <img class="plate__img" src="/img/dama-placa-1024.webp" width="1024" height="682" loading="lazy" decoding="async" alt="Dama de honra em vestido rosé caminha pelo corredor da cerimônia segurando a placa “Lá vem a noiva”.">
+                </picture>
+              </div>
+            </div>
+            <figcaption class="plate__caption micro"><span>Fig. 03</span><span>Dama de honra em rosé</span></figcaption>
+          </figure>
+
+          <div class="ato__stage">
+            <header class="ato__head">
+              <p class="ato__label micro" data-reveal="fade"><span>Ato I</span><span class="dash" aria-hidden="true"></span><span>Cerimônia</span></p>
+              <h3 class="ato__word display" id="ato-1-title" data-lines data-drift="-5">
+                <span class="tl"><span class="tl__in">Cortejo</span></span>
+              </h3>
+            </header>
+
+            <figure class="plate ato1__a" data-reveal="plate" data-parallax data-float="5">
+              <div class="plate__frame">
+                <div class="plate__par">
+                  <picture class="plate__zoom">
+                    <source type="image/avif" srcset="/img/damas-trio-440.avif 440w, /img/damas-trio-682.avif 682w" sizes="(min-width: 900px) 39vw, 80vw">
+                    <source type="image/webp" srcset="/img/damas-trio-440.webp 440w, /img/damas-trio-682.webp 682w" sizes="(min-width: 900px) 39vw, 80vw">
+                    <img class="plate__img" src="/img/damas-trio-682.webp" width="682" height="1024" loading="lazy" decoding="async" alt="Três damas de honra em vestidos rosé de saia ampla, em um caminho de jardim.">
+                  </picture>
+                </div>
+              </div>
+              <figcaption class="plate__caption micro"><span>Fig. 04</span><span>Damas de honra, mangas estruturadas</span></figcaption>
+            </figure>
+
+            <p class="ato__text lead" data-split>Madrinhas e damas em uma só cor. Presença que acompanha, sem disputar o olhar.</p>
+
+            <figure class="plate ato1__b" data-reveal="plate" data-float="-4">
+              <div class="plate__frame">
+                <div class="plate__par">
+                  <picture class="plate__zoom">
+                    <source type="image/avif" srcset="/img/madrinhas-rose-440.avif 440w, /img/madrinhas-rose-768.avif 768w" sizes="(min-width: 900px) 24vw, 62vw">
+                    <source type="image/webp" srcset="/img/madrinhas-rose-440.webp 440w, /img/madrinhas-rose-768.webp 768w" sizes="(min-width: 900px) 24vw, 62vw">
+                    <img class="plate__img" src="/img/madrinhas-rose-768.webp" width="768" height="1024" loading="lazy" decoding="async" alt="Seis madrinhas em vestidos longos rosé, cada uma com sua modelagem, diante de um arco de flores.">
+                  </picture>
+                </div>
+              </div>
+              <figcaption class="plate__caption micro"><span>Fig. 05</span><span>Madrinhas em rosé, seis modelagens</span></figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- ------------------------------ Ato II ------------------------------ -->
+        <article class="ato ato--2" id="ato-2" aria-labelledby="ato-2-title">
+          <div class="ato__stage">
+            <header class="ato__head">
+              <p class="ato__label micro" data-reveal="fade"><span>Ato II</span><span class="dash" aria-hidden="true"></span><span>O vestido</span></p>
+              <h3 class="ato__word display" id="ato-2-title" data-lines data-drift="5">
+                <span class="tl"><span class="tl__in">Noiva</span></span>
+              </h3>
+            </header>
+
+            <figure class="plate ato2__a" data-reveal="plate" data-parallax>
+              <div class="plate__frame">
+                <div class="plate__par">
+                  <picture class="plate__zoom">
+                    <source type="image/avif" srcset="/img/noiva-renda-380.avif 380w, /img/noiva-renda-575.avif 575w" sizes="(min-width: 900px) 37vw, 78vw">
+                    <source type="image/webp" srcset="/img/noiva-renda-380.webp 380w, /img/noiva-renda-575.webp 575w" sizes="(min-width: 900px) 37vw, 78vw">
+                    <img class="plate__img" src="/img/noiva-renda-575.webp" width="575" height="1024" loading="lazy" decoding="async" alt="Vestido de noiva em manequim: tule com flores e folhas de renda em relevo.">
+                  </picture>
+                </div>
+              </div>
+              <figcaption class="plate__caption micro"><span>Fig. 06</span><span>Vestido de noiva, flores em relevo</span></figcaption>
+            </figure>
+
+            <p class="ato__text lead" data-split>Renda floral em relevo sobre tule. O detalhe como protagonista silencioso.</p>
+
+            <figure class="plate ato2__b" data-reveal="plate" data-float="6">
+              <div class="plate__frame">
+                <div class="plate__par">
+                  <picture class="plate__zoom">
+                    <source type="image/avif" srcset="/img/noiva-dia-372.avif 372w" sizes="(min-width: 900px) 23vw, 56vw">
+                    <source type="image/webp" srcset="/img/noiva-dia-372.webp 372w" sizes="(min-width: 900px) 23vw, 56vw">
+                    <img class="plate__img" src="/img/noiva-dia-372.webp" width="372" height="520" loading="lazy" decoding="async" alt="Detalhe da saia do vestido de noiva, coberta de flores em relevo, com buquê em tons de rosa.">
+                  </picture>
+                </div>
+              </div>
+              <figcaption class="plate__caption micro"><span>Fig. 07</span><span>O vestido, no dia</span></figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- ------------------------------ Ato III ------------------------------ -->
+        <article class="ato ato--3 strip" id="ato-3" aria-labelledby="ato-3-title" data-strip>
+          <div class="strip__inner">
+            <header class="strip__head">
+              <p class="ato__label micro" data-reveal="fade"><span>Ato III</span><span class="dash" aria-hidden="true"></span><span>Bordados &amp; laços</span></p>
+              <h3 class="ato__word display" id="ato-3-title" data-lines data-strip-word>
+                <span class="tl"><span class="tl__in">Infância</span></span>
+              </h3>
+              <p class="strip__text lead" data-split>Golas, bordados e laços. A delicadeza em escala menor.</p>
+            </header>
+
+            <div class="strip__track" data-strip-track>
+              <figure class="plate strip__item strip__item--1" data-reveal="plate" style="--ar: 566 / 1024; --h: 68; --y: 2">
+                <div class="plate__frame">
+                  <div class="plate__par">
+                    <picture class="plate__zoom">
+                      <source type="image/avif" srcset="/img/infancia-golas-380.avif 380w, /img/infancia-golas-566.avif 566w" sizes="(min-width: 1024px) 30vw, 76vw">
+                      <source type="image/webp" srcset="/img/infancia-golas-380.webp 380w, /img/infancia-golas-566.webp 566w" sizes="(min-width: 1024px) 30vw, 76vw">
+                      <img class="plate__img" src="/img/infancia-golas-566.webp" width="566" height="1024" loading="lazy" decoding="async" alt="Duas meninas sorrindo de mãos dadas, em vestidos verde e vermelho com gola branca bordada.">
+                    </picture>
+                  </div>
+                </div>
+                <figcaption class="plate__caption micro"><span>Fig. 08</span><span>Vestidos com gola bordada</span></figcaption>
+              </figure>
+
+              <figure class="plate strip__item strip__item--2" data-reveal="plate" style="--ar: 3 / 4; --h: 34; --y: 14">
+                <div class="plate__frame">
+                  <div class="plate__par">
+                    <picture class="plate__zoom">
+                      <source type="image/avif" srcset="/img/gola-detalhe-320.avif 320w, /img/gola-detalhe-575.avif 575w" sizes="(min-width: 1024px) 20vw, 42vw">
+                      <source type="image/webp" srcset="/img/gola-detalhe-320.webp 320w, /img/gola-detalhe-575.webp 575w" sizes="(min-width: 1024px) 20vw, 42vw">
+                      <img class="plate__img" src="/img/gola-detalhe-575.webp" width="575" height="1024" loading="lazy" decoding="async" alt="Detalhe de gola branca com vivo vermelho e flores bordadas." style="--pos: 50% 32%">
+                    </picture>
+                  </div>
+                </div>
+                <figcaption class="plate__caption micro"><span>Fig. 09</span><span>Gola bordada, detalhe</span></figcaption>
+              </figure>
+
+              <figure class="plate strip__item strip__item--3" data-reveal="plate" style="--ar: 682 / 1024; --h: 56; --y: -7">
+                <div class="plate__frame">
+                  <div class="plate__par">
+                    <picture class="plate__zoom">
+                      <source type="image/avif" srcset="/img/vestido-branco-380.avif 380w, /img/vestido-branco-682.avif 682w" sizes="(min-width: 1024px) 28vw, 48vw">
+                      <source type="image/webp" srcset="/img/vestido-branco-380.webp 380w, /img/vestido-branco-682.webp 682w" sizes="(min-width: 1024px) 28vw, 48vw">
+                      <img class="plate__img" src="/img/vestido-branco-682.webp" width="682" height="1024" loading="lazy" decoding="async" alt="Criança em vestido branco de gola ampla, com vivos vermelhos e flores bordadas.">
+                    </picture>
+                  </div>
+                </div>
+                <figcaption class="plate__caption micro"><span>Fig. 10</span><span>Vestido branco, vivos em vermelho</span></figcaption>
+              </figure>
+
+              <figure class="plate strip__item strip__item--4" data-reveal="plate" style="--ar: 772 / 1024; --h: 40; --y: 12">
+                <div class="plate__frame">
+                  <div class="plate__par">
+                    <picture class="plate__zoom">
+                      <source type="image/avif" srcset="/img/azul-manequim-380.avif 380w, /img/azul-manequim-772.avif 772w" sizes="(min-width: 1024px) 22vw, 42vw">
+                      <source type="image/webp" srcset="/img/azul-manequim-380.webp 380w, /img/azul-manequim-772.webp 772w" sizes="(min-width: 1024px) 22vw, 42vw">
+                      <img class="plate__img" src="/img/azul-manequim-772.webp" width="772" height="1024" loading="lazy" decoding="async" alt="Vestido infantil azul com flores bordadas no peito e mangas com renda, em manequim.">
+                    </picture>
+                  </div>
+                </div>
+                <figcaption class="plate__caption micro"><span>Fig. 11</span><span>Vestido azul, bordado floral</span></figcaption>
+              </figure>
+
+              <figure class="plate strip__item strip__item--5" data-reveal="plate" style="--ar: 770 / 1024; --h: 64; --y: -2">
+                <div class="plate__frame">
+                  <div class="plate__par">
+                    <picture class="plate__zoom">
+                      <source type="image/avif" srcset="/img/azul-movimento-440.avif 440w, /img/azul-movimento-770.avif 770w" sizes="(min-width: 1024px) 36vw, 80vw">
+                      <source type="image/webp" srcset="/img/azul-movimento-440.webp 440w, /img/azul-movimento-770.webp 770w" sizes="(min-width: 1024px) 36vw, 80vw">
+                      <img class="plate__img" src="/img/azul-movimento-770.webp" width="770" height="1024" loading="lazy" decoding="async" alt="Menina de costas, olhando por sobre o ombro, em vestido azul com laço branco.">
+                    </picture>
+                  </div>
+                </div>
+                <figcaption class="plate__caption micro"><span>Fig. 12</span><span>O mesmo azul, em movimento</span></figcaption>
+              </figure>
+
+              <figure class="plate strip__item strip__item--6" data-reveal="plate" style="--ar: 768 / 1024; --h: 38; --y: -14">
+                <div class="plate__frame">
+                  <div class="plate__par">
+                    <picture class="plate__zoom">
+                      <source type="image/avif" srcset="/img/azul-ceu-cabide-380.avif 380w, /img/azul-ceu-cabide-768.avif 768w" sizes="(min-width: 1024px) 22vw, 42vw">
+                      <source type="image/webp" srcset="/img/azul-ceu-cabide-380.webp 380w, /img/azul-ceu-cabide-768.webp 768w" sizes="(min-width: 1024px) 22vw, 42vw">
+                      <img class="plate__img" src="/img/azul-ceu-cabide-768.webp" width="768" height="1024" loading="lazy" decoding="async" alt="Vestido infantil azul-céu com mangas bufantes e saia volumosa, no cabide.">
+                    </picture>
+                  </div>
+                </div>
+                <figcaption class="plate__caption micro"><span>Fig. 13</span><span>Azul-céu, mangas bufantes</span></figcaption>
+              </figure>
+
+              <figure class="plate strip__item strip__item--7" data-reveal="plate" style="--ar: 768 / 1024; --h: 60; --y: 6">
+                <div class="plate__frame">
+                  <div class="plate__par">
+                    <picture class="plate__zoom">
+                      <source type="image/avif" srcset="/img/azul-ceu-440.avif 440w, /img/azul-ceu-768.avif 768w" sizes="(min-width: 1024px) 34vw, 76vw">
+                      <source type="image/webp" srcset="/img/azul-ceu-440.webp 440w, /img/azul-ceu-768.webp 768w" sizes="(min-width: 1024px) 34vw, 76vw">
+                      <img class="plate__img" src="/img/azul-ceu-768.webp" width="768" height="1024" loading="lazy" decoding="async" alt="Criança sorrindo em vestido azul-céu de mangas bufantes e saia volumosa.">
+                    </picture>
+                  </div>
+                </div>
+                <figcaption class="plate__caption micro"><span>Fig. 14</span><span>O azul-céu, em cena</span></figcaption>
+              </figure>
+
+              <figure class="plate strip__item strip__item--8" data-reveal="plate" style="--ar: 682 / 1024; --h: 46; --y: -10">
+                <div class="plate__frame">
+                  <div class="plate__par">
+                    <picture class="plate__zoom">
+                      <source type="image/avif" srcset="/img/rose-frente-380.avif 380w, /img/rose-frente-682.avif 682w" sizes="(min-width: 1024px) 24vw, 42vw">
+                      <source type="image/webp" srcset="/img/rose-frente-380.webp 380w, /img/rose-frente-682.webp 682w" sizes="(min-width: 1024px) 24vw, 42vw">
+                      <img class="plate__img" src="/img/rose-frente-682.webp" width="682" height="1024" loading="lazy" decoding="async" alt="Menina em vestido rosé de mangas bufantes, com bordado floral e saia em camadas.">
+                    </picture>
+                  </div>
+                </div>
+                <figcaption class="plate__caption micro"><span>Fig. 15</span><span>Rosé, bordado floral</span></figcaption>
+              </figure>
+
+              <figure class="plate strip__item strip__item--9" data-reveal="plate" style="--ar: 682 / 1024; --h: 66; --y: 3">
+                <div class="plate__frame">
+                  <div class="plate__par">
+                    <picture class="plate__zoom">
+                      <source type="image/avif" srcset="/img/rose-costas-440.avif 440w, /img/rose-costas-682.avif 682w" sizes="(min-width: 1024px) 32vw, 48vw">
+                      <source type="image/webp" srcset="/img/rose-costas-440.webp 440w, /img/rose-costas-682.webp 682w" sizes="(min-width: 1024px) 32vw, 48vw">
+                      <img class="plate__img" src="/img/rose-costas-682.webp" width="682" height="1024" loading="lazy" decoding="async" alt="Costas de vestido infantil rosé com botões perolados e um grande laço.">
+                    </picture>
+                  </div>
+                </div>
+                <figcaption class="plate__caption micro"><span>Fig. 16</span><span>Costas: botões e laço</span></figcaption>
+              </figure>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- ============================= INTERLÚDIO ============================= -->
+      <section class="interludio" id="interludio" aria-labelledby="interludio-title" data-zone="dark">
+        <div class="sec-head" data-reveal="head">
+          <span class="rule" aria-hidden="true"></span>
+          <p class="micro">Interlúdio</p>
+          <p class="micro sec-head__n" aria-hidden="true">(03)</p>
+        </div>
+
+        <div class="interludio__grid">
+          <h2 class="interludio__title display" id="interludio-title" data-lines>
+            <span class="tl tl--a"><span class="tl__in">A verdadeira elegância</span></span>
+            <span class="tl tl--b"><span class="tl__in">não precisa ser</span></span>
+            <span class="tl tl--c"><span class="tl__in"><em>anunciada.</em></span></span>
+          </h2>
+
+          <p class="interludio__text lead" data-split>Ela se reconhece no silêncio de um tecido, em um gesto, no olhar de quem vê.</p>
+
+          <figure class="plate interludio__main" data-reveal="plate" data-parallax>
+            <div class="plate__frame">
+              <div class="plate__par">
+                <picture class="plate__zoom">
+                  <source type="image/avif" srcset="/img/madrinhas-reacao-640.avif 640w, /img/madrinhas-reacao-1024.avif 1024w, /img/madrinhas-reacao-1536.avif 1536w" sizes="(min-width: 900px) 62vw, 100vw">
+                  <source type="image/webp" srcset="/img/madrinhas-reacao-640.webp 640w, /img/madrinhas-reacao-1024.webp 1024w, /img/madrinhas-reacao-1536.webp 1536w" sizes="(min-width: 900px) 62vw, 100vw">
+                  <img class="plate__img" src="/img/madrinhas-reacao-1024.webp" width="1024" height="682" loading="lazy" decoding="async" alt="Madrinhas em vestidos verde-azulados riem e aplaudem, emocionadas.">
+                </picture>
+              </div>
+            </div>
+            <figcaption class="plate__caption micro"><span>Quadro II</span><span>A reação</span></figcaption>
+          </figure>
+
+          <figure class="plate interludio__inset" data-reveal="plate" data-float="7">
+            <div class="plate__frame">
+              <div class="plate__par">
+                <picture class="plate__zoom">
+                  <source type="image/avif" srcset="/img/madrinhas-antes-480.avif 480w, /img/madrinhas-antes-1024.avif 1024w" sizes="(min-width: 900px) 24vw, 48vw">
+                  <source type="image/webp" srcset="/img/madrinhas-antes-480.webp 480w, /img/madrinhas-antes-1024.webp 1024w" sizes="(min-width: 900px) 24vw, 48vw">
+                  <img class="plate__img" src="/img/madrinhas-antes-1024.webp" width="1024" height="682" loading="lazy" decoding="async" alt="As mesmas madrinhas, instantes antes, em expectativa.">
+                </picture>
+              </div>
+            </div>
+            <figcaption class="plate__caption micro"><span>Quadro I</span><span>O instante antes</span></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- =============================== CONVITE =============================== -->
+      <section class="convite" id="convite" aria-labelledby="convite-title" data-zone="ivory">
+        <div class="sec-head" data-reveal="head">
+          <span class="rule" aria-hidden="true"></span>
+          <p class="micro">Convite</p>
+          <p class="micro sec-head__n" aria-hidden="true">(04)</p>
+        </div>
+
+        <figure class="plate convite__figure" data-reveal="plate" data-parallax>
+          <div class="plate__frame">
+            <div class="plate__par">
+              <picture class="plate__zoom">
+                <source type="image/avif" srcset="/img/duas-amigas-440.avif 440w, /img/duas-amigas-770.avif 770w" sizes="(min-width: 900px) 22vw, 52vw">
+                <source type="image/webp" srcset="/img/duas-amigas-440.webp 440w, /img/duas-amigas-770.webp 770w" sizes="(min-width: 900px) 22vw, 52vw">
+                <img class="plate__img" src="/img/duas-amigas-770.webp" width="770" height="1024" loading="lazy" decoding="async" alt="Duas jovens sorrindo lado a lado, uma em vestido longo azul-marinho e outra em vestido terracota de laise.">
+              </picture>
+            </div>
+          </div>
+        </figure>
+
+        <h2 class="convite__title display" id="convite-title" data-lines>
+          <span class="tl tl--a"><span class="tl__in">Vista aquilo que</span></span>
+          <span class="tl tl--b"><span class="tl__in">traduz <em>quem você é.</em></span></span>
+        </h2>
+
+        <p class="convite__text body" data-reveal="fade">Conheça nossas peças e descubra uma nova expressão do seu estilo.</p>
+
+        <div class="convite__cta" data-reveal="fade">
+          <a class="btn btn--solid btn--lg" href="__WHATSAPP_URL__" target="_blank" rel="noopener">
+            <svg class="btn__brand" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+            <span class="btn__label">Fale conosco pelo WhatsApp</span>
+            <span class="btn__icon" aria-hidden="true">
+              <svg><use href="#i-arrow" /></svg>
+              <svg><use href="#i-arrow" /></svg>
+            </span>
+            <span class="sr-only">(abre em nova aba)</span>
+          </a>
+          <p class="micro convite__note">Atendimento exclusivamente pelo WhatsApp</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================ RODAPÉ ================================ -->
+    <footer class="site-footer">
+      <div class="footer__top">
+        <p class="footer__line lead">Elegância que transcende o tempo.</p>
+
+        <div class="footer__col">
+          <p class="micro footer__label">Atendimento</p>
+          <a class="link" href="__WHATSAPP_URL__" target="_blank" rel="noopener">
+            WhatsApp
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+            <span class="sr-only">(abre em nova aba)</span>
+          </a>
+        </div>
+
+        <nav class="footer__col" aria-label="Rodapé">
+          <p class="micro footer__label">Índice</p>
+          <a class="link" href="#manifesto">Manifesto</a>
+          <a class="link" href="#colecao">Coleção</a>
+          <a class="link" href="#convite">Convite</a>
+        </nav>
+      </div>
+
+      <p class="footer__mark display" aria-hidden="true" data-footer-mark><span data-footer-mark-text>__BRAND__</span></p>
+
+      <div class="footer__bottom micro">
+        <p>© __YEAR__ __BRAND__</p>
+        <p class="footer__edition">Edição N.º 01 · __YEAR__</p>
+        <a class="footer__top-link" href="#topo">
+          Voltar ao topo
+          <svg class="icon" aria-hidden="true"><use href="#i-up" /></svg>
+        </a>
+      </div>
+    </footer>
+
+    <!-- Acesso rápido ao WhatsApp (somente em telas pequenas) -->
+    <a class="wa-bar" href="__WHATSAPP_URL__" target="_blank" rel="noopener" data-wa-bar>
+      <span class="wa-bar__label micro">
+        <svg class="wa-bar__brand" aria-hidden="true"><use href="#i-whatsapp" /></svg>
+        Atendimento pelo WhatsApp
+      </span>
+      <svg class="icon" aria-hidden="true"><use href="#i-arrow" /></svg>
+      <span class="sr-only">(abre em nova aba)</span>
+    </a>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

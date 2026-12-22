@@ -1,0 +1,156 @@
+{
+  "noiva-escada": {
+    "width": 682,
+    "height": 1024,
+    "widths": [
+      480,
+      682,
+      1023
+    ]
+  },
+  "floral": {
+    "width": 584,
+    "height": 1024,
+    "widths": [
+      380,
+      584
+    ]
+  },
+  "dama-placa": {
+    "width": 1024,
+    "height": 682,
+    "widths": [
+      640,
+      1024,
+      1536
+    ]
+  },
+  "damas-trio": {
+    "width": 682,
+    "height": 1024,
+    "widths": [
+      440,
+      682
+    ]
+  },
+  "madrinhas-rose": {
+    "width": 768,
+    "height": 1024,
+    "widths": [
+      440,
+      768
+    ]
+  },
+  "noiva-renda": {
+    "width": 575,
+    "height": 1024,
+    "widths": [
+      380,
+      575
+    ]
+  },
+  "noiva-dia": {
+    "width": 372,
+    "height": 520,
+    "widths": [
+      372
+    ]
+  },
+  "infancia-golas": {
+    "width": 566,
+    "height": 1024,
+    "widths": [
+      380,
+      566
+    ]
+  },
+  "gola-detalhe": {
+    "width": 575,
+    "height": 1024,
+    "widths": [
+      320,
+      575
+    ]
+  },
+  "vestido-branco": {
+    "width": 682,
+    "height": 1024,
+    "widths": [
+      380,
+      682
+    ]
+  },
+  "azul-manequim": {
+    "width": 772,
+    "height": 1024,
+    "widths": [
+      380,
+      772
+    ]
+  },
+  "azul-movimento": {
+    "width": 770,
+    "height": 1024,
+    "widths": [
+      440,
+      770
+    ]
+  },
+  "azul-ceu-cabide": {
+    "width": 768,
+    "height": 1024,
+    "widths": [
+      380,
+      768
+    ]
+  },
+  "azul-ceu": {
+    "width": 768,
+    "height": 1024,
+    "widths": [
+      440,
+      768
+    ]
+  },
+  "rose-frente": {
+    "width": 682,
+    "height": 1024,
+    "widths": [
+      380,
+      682
+    ]
+  },
+  "rose-costas": {
+    "width": 682,
+    "height": 1024,
+    "widths": [
+      440,
+      682
+    ]
+  },
+  "madrinhas-reacao": {
+    "width": 1024,
+    "height": 682,
+    "widths": [
+      640,
+      1024,
+      1536
+    ]
+  },
+  "madrinhas-antes": {
+    "width": 1024,
+    "height": 682,
+    "widths": [
+      480,
+      1024
+    ]
+  },
+  "duas-amigas": {
+    "width": 770,
+    "height": 1024,
+    "widths": [
+      440,
+      770
+    ]
+  }
+}
